@@ -2,3 +2,4 @@ First sample
 Second sample
 Role test: neither
 Role test: committer
+Role test: author
