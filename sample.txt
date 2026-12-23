@@ -1,2 +1,3 @@
 First sample
 Second sample
+Role test: neither
